@@ -357,6 +357,11 @@
                                                     class="nav-link">Centre for Entrepreneurship and Skill
                                                     Acquisition</a>
                                             </li>
+                                            <li class="nav-item"><a
+                                                    href="{{ route('centres.show', 'centre-for-development-and-in-house-training') }}"
+                                                    class="nav-link">Centre for Development and In-House
+                                                    Training</a>
+                                            </li>
 
                                         </ul>
                                     </li>
@@ -901,6 +906,12 @@
                                                         <a href="{{ route('entrepreneurship') }}"
                                                             class="accordion-link">
                                                             Centre for Entrepreneurship and Skill Acquisition
+                                                        </a>
+                                                    </div>
+                                                    <div class="accordion-item">
+                                                        <a href="{{ route('centres.show', 'centre-for-development-and-in-house-training') }}"
+                                                            class="accordion-link">
+                                                            Centre for Development and In-House Training
                                                         </a>
                                                     </div>
                                                 </div>

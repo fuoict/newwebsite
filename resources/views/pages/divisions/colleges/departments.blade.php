@@ -188,7 +188,7 @@
         </h3>
         <p style="color:#888;font-size:14px;margin-bottom:28px;
                    border-bottom:2px solid #035F39;padding-bottom:12px">
-            Meet the dedicated faculty of the {{ $Department->department_name }}
+            Meet the dedicated academic staffs of the {{ $Department->department_name }}
         </p>
         <div class="row g-4">
             @foreach($lecturers as $lecturer)
